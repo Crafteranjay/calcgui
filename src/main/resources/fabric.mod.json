@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "calcgui",
+  "version": "1.3.0+26.4.1",
+  "name": "CalcMod GUI",
+  "description": "A tabbed screen for CalcMod. Press K. Add-on, not made by the CalcMod authors.",
+  "icon": "assets/calcgui/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "calcgui.CalcGui"
+    ]
+  },
+  "depends": {
+    "minecraft": "26.4.1",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "calcmod": ">=1.6.1",
+    "java": ">=25"
+  }
+}
