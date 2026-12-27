@@ -1,5 +1,6 @@
 package calcgui;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.Screen;
@@ -65,7 +66,7 @@ class SearchScreen extends Screen {
     public boolean mouseClicked(MouseButtonEvent click, boolean doubled) {
         Entry entry = click.button() == InputConstants.MOUSE_BUTTON_LEFT ? at(click.x(), click.y()) : null;
         if (entry == null) return super.mouseClicked(click, doubled);
-        minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F));
+        minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK));
         picked.accept(entry.name());
         onClose();
         return true;

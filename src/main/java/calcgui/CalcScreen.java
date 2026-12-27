@@ -472,7 +472,7 @@ public class CalcScreen extends Screen {
     public boolean mouseClicked(MouseButtonEvent click, boolean doubled) {
         int clicked = tabAt(click.x(), click.y());
         if (click.button() == InputConstants.MOUSE_BUTTON_LEFT && clicked >= 0) {
-            minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F));
+            minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK));
             tab = clicked;
             tool = 0;
             help = false;
@@ -483,7 +483,7 @@ public class CalcScreen extends Screen {
         }
         Row row = click.button() == InputConstants.MOUSE_BUTTON_LEFT ? rowAt(click.x(), click.y()) : null;
         if (row != null && row.source() == null) {
-            minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F));
+            minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK));
             open(row);
             return true;
         }
